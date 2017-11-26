@@ -4,4 +4,4 @@ All tests are found in ```__tests__``` subdirectories and are suffixed with ```.
 
 Run tests with: ```npm test [test_file]```
 
-You can find an example of an integration test for the "REST API Test" in ```routes/__tests__/restAPITest.test.js```.
+You can find an example of an integration test for the REST API Test in ```routes/__tests__/restAPITest.test.js```.
