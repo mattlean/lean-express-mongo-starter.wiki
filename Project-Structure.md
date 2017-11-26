@@ -2,7 +2,7 @@
 Primary entry point for the application.
 
 # config/
-The configurations for the project reside here. ```/config/index.js``` will load different configurations depending on whether or not the application is run in development, production, or testing mode.
+The configurations for the project reside here. ```config/index.js``` will load different configurations depending on whether or not the application is run in development, production, or testing mode.
 
 # models/
 All [Mongoose schemas](http://mongoosejs.com/docs/guide.html) are found here.
