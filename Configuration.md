@@ -1,1 +1,1 @@
-_Coming soon..._
+The application can be run with different configurations depending on what flag is passed in when the application process is started. These configurations can be viewed and edited in ```config/```.
