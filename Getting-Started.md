@@ -24,5 +24,7 @@ While mongod is still running, run the following command to start the applicatio
 
 ```npm run watch```
 
+You can now view the application at [http://localhost:3000](http://localhost:3000).
+
 # 7. Develop!
 Start developing!
