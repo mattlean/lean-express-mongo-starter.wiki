@@ -10,5 +10,5 @@ There is an example project setup for deployment to [Heroku](https://heroku.com)
 # Run Heroku App Locally
 To run your Heroku app locally, first [setup your ```.env``` file](https://devcenter.heroku.com/articles/heroku-local#set-up-your-local-environment-variables) to point to the mLab MongoDB. Note that ```.env``` should never be versioned and is already listed in your ```.gitignore```.
 
-After that all you need to do is run ```npm run preview``` and go to [http://localhost:5000](http://localhost:5000). Now start developing!
+After that all you need to do is run ```npm run preview``` and view the application at [http://localhost:5000](http://localhost:5000). Now start developing!
 
